@@ -1,0 +1,1 @@
+ALTER TABLE `video_settings` ADD `ranking_complete` integer DEFAULT false NOT NULL;

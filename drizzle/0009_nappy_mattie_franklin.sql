@@ -1,0 +1,1 @@
+CREATE INDEX `analytics_browsers_day_idx` ON `analytics_browsers` (`day`);
